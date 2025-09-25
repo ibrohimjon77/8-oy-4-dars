@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css">
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="card">
+        <h1 class="form-title"> Shakl Generator</h1>
+
+        <form id="shapeForm" class="form">
+          <div class="form-group">
+            <label>Shakl</label>
+            <select name="shape" class="input">
+              <option value="square">Kvadrat</option>
+              <option value="circle">Doira</option>
+              <option value="triangle">Uchburchak</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Background rangi</label>
+            <input type="color" name="bgColor" class="input" />
+          </div>
+
+          <div class="form-group">
+            <label>Bo‘yi </label>
+            <input type="number" name="height" class="input" />
+          </div>
+
+          <div class="form-group">
+            <label>Eni </label>
+            <input type="number" name="width" class="input" />
+          </div>
+
+          <div class="form-group">
+            <label>Border-radius</label>
+            <input type="number" name="radius" class="input" />
+          </div>
+
+          <div class="form-group">
+            <label>Border rangi</label>
+            <input type="color" name="borderColor" class="input" />
+          </div>
+
+          <div class="form-group">
+            <label>Border qalinligi </label>
+            <input type="number" name="borderWidth" class="input" />
+          </div>
+
+          <button type="submit" class="btn">Submit</button>
+        </form>
+      </div>
+
+      <div id="shape" class="shape-preview">
+        Shakl chiqadigan joy
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
